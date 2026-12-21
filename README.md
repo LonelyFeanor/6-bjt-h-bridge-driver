@@ -50,10 +50,15 @@ The circuit was laid out as a **2-layer PCB** in KiCad 9.0, separating high-curr
 ### Schematic
 ![KiCad Schematic](docs/images/kicad_schematic.png)
 
-### 2D Layout & 3D Renders
-| 2D PCB Layout | 3D Top View | 3D Bottom View |
-| :---: | :---: | :---: |
-| ![2D Layout](docs/images/kicad_pcb_2d.png) | ![3D Top](docs/images/kicad_pcb_3d_top.png) | ![3D Bottom](docs/images/kicad_pcb_3d_bottom.png) |
+### 2D PCB Layout
+<p align="center">
+  <img src="docs/images/kicad_pcb_2d.png" alt="2D PCB Layout" width="650"/>
+</p>
+
+### 3D Renders
+| 3D Top View | 3D Bottom View |
+| :---: | :---: |
+| <img src="docs/images/kicad_pcb_3d_top.png" alt="3D Top View" width="400"/> | <img src="docs/images/kicad_pcb_3d_bottom.png" alt="3D Bottom View" width="400"/> |
 
 ---
 
@@ -75,7 +80,7 @@ To validate the hardware design before physical assembly, the circuit was tested
 ---
 
 ### 1. Efficiency & Conduction Loss Analysis
-![Efficiency Analysis](docs/images/matlab_efficiency.png)
+![Efficiency Analysis](docs/images/matlab_efficiency_loss.png)
 
 * **What is Tested:** Power transfer efficiency ($\eta$) and total transistor power dissipation across varying load currents at a 12V supply.
 * **Theoretical Basis:** Unlike MOSFETs (whose conduction loss scales as $I^2 \cdot R_{DS(on)}$), Darlington BJTs exhibit a nearly fixed saturation voltage drop ($V_{CE(sat)} \approx 1.5\text{V} - 2.0\text{V}$ per device). Because current flows through one high-side and one low-side transistor in series, the bridge drops roughly $3\text{V} - 4\text{V}$ before reaching the motor.
